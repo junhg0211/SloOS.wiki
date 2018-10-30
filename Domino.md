@@ -1,1 +1,1 @@
-**도미노**는 2018년 스치가 새로 개발한 [슬로 OS](https://github.com/junhg0211/SloOS/wiki)에서 사용하기 위해 개발한 프로그래밍 언어이다.
+**도미노**는 2018년 스치가 새로 개발한 [슬로 OS](https://github.com/junhg0211/SloOS/wiki)에서 사용하기 위해 개발한 프로그래밍 언어이다. 깃허브 프로젝트는 [이 링크](https://github.com/junhg0211/SloOS/projects/1)를 통해 확인할 수 있다.
