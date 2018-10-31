@@ -2,9 +2,12 @@
 
 # 구문
 ## 기본
+### set-raw
+`set-raw $<변수_이름> <_값>`
+* ex) `set-raw $hello 'Hello, world!'`
+
 ### set
-`set $<변수_이름> <_값>`
-* ex) `set $hello 'Hello, world!'`
+`set $<변수_이름> <변수형> [<파라미터_이름> <값>]`
 
 ## window
 ### window-set
